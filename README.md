@@ -40,3 +40,5 @@ Também foram aplicados: fundo e sprites pré-renderizados, partículas limitada
 
 ## Aviso
 Projeto não oficial, sem afiliação com Team Shanghai Alice. Touhou Project © ZUN / Team Shanghai Alice.
+
+Distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
